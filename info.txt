@@ -1,0 +1,127 @@
+KAHVILA AURORA – LÄHTEET JA TEKIJÄNOIKEUDET
+
+Tekijä: Taisiia Mikunova
+Ryhmä: TIK26SP
+Oppilaitos: Oulun ammattikorkeakoulu (OAMK)
+Vuosi: 2026
+
+**1. TIETOA SIVUSTOSTA**
+
+Kahvila Aurora on kuvitteellinen kahvila, jonka verkkosivusto on toteutettu osana K5-harjoitustyötä Oulun ammattikorkeakoulussa. Sivusto on tarkoitettu opiskelukäyttöön, eikä se edusta oikeaa yritystä.
+
+**2. TEKOÄLYN HYÖDYNTÄMINEN**
+
+Sivuston suunnittelussa ja toteutuksessa on hyödynnetty OpenAI:n ChatGPT-tekoälyä joulukuussa 2026.
+
+ChatGPT:tä on käytetty seuraaviin tarkoituksiin:
+
+- Sivuston rakenteen suunnittelu.
+- Tekstisisällön tuottaminen.
+- Kuvien ja kahvilan logon luominen.
+- HTML- ja CSS-koodin kehittäminen.
+- Koodin virheiden tunnistaminen ja korjaaminen.
+
+Kaikki sivuston tekstisisällöt on tuotettu ChatGPT:n avulla. Kaikki sivuston kuvat ja kahvilan logo on luotu tekoälyllä lukuun ottamatta Unsplash-palvelusta ladattua revontulikuvaa.
+
+Lähde:
+OpenAI. 2026. ChatGPT. Tekoälysovellus.
+Luettavissa: https://chatgpt.com/
+
+**3. KUVAT JA TEKIJÄNOIKEUDET**
+
+**Tekoälyllä luodut kuvat**
+
+Kaikki sivuston kuvat ja kahvilan logo on luotu OpenAI ChatGPT -tekoälyllä lukuun ottamatta revontulet.png-kuvaa. Tekoälyllä luodut kuvat esittävät kuvitteellista Kahvila Auroraa, sen tuotteita ja tunnelmaa.
+
+Lähde: OpenAI, ChatGPT.
+https://chatgpt.com/
+Käytetty: joulukuu 2026.
+
+**Unsplash-palvelusta ladattu kuva**
+
+Tiedostonimi: revontulet.png
+Kuvaaja: Dylan Shaw
+Kuvan nimi: A green aurora bore over a forest at night
+Kuvauspaikka: Rovaniemi, Suomi
+Lähde: Unsplash
+Julkaisupäivä: 31.12.2024
+Lisenssi: Unsplash License
+Viitattu: 16.12.2026
+Käyttökohde: Meistä-sivu – Pohjoisen luonnon inspiroima
+
+Saatavissa:
+https://unsplash.com/photos/a-green-aurora-bore-over-a-forest-at-night-Eidt4pzNYFU
+
+Lisenssiehdot:
+https://unsplash.com/license
+
+**4. SIVUSTON INSPIRAATIO JA RUOKALISTA**
+
+Sivuston suunnittelussa on käytetty inspiraation lähteenä oululaisen Café Roosterin verkkosivustoa.
+
+Kahvila Auroran esimerkkilounaslista perustuu Café Roosterin viikon 51 lounaslistaan (14.–18.12.2026). Ruokalistan sisältöä on muokattu kuvitteelliseen kahvilaan sopivaksi.
+
+Kahvila Aurora ei ole sidoksissa Café Roosteriin.
+
+Lähde:
+Café Rooster. 2026. Verkkosivusto ja viikon 51 lounaslista.
+Luettavissa: https://rooster.fi/
+Viitattu: 16.12.2026.
+
+**5. OULUN KAUPUNGIN BRÄNDI**
+
+Sivuston visuaalisessa ilmeessä on hyödynnetty Oulun kaupungin brändikäsikirjan värejä ja typografiaa.
+
+Käytetyt värit:
+
+- Tummansininen: #001E96
+- Magenta: #E10069
+- Turkoosi: #00DBFF
+- Valkoinen: #FFFFFF
+- Musta: #000000
+
+Käytetyt fontit:
+
+- Oulun Graadi
+- Barlow
+
+Lähteet:
+
+Oulun kaupunki. s.a. Oulun kaupungin brändi.
+Luettavissa: https://www.ouka.fi/viestinta/brandi
+Viitattu: 16.12.2026.
+
+Google Fonts. s.a. Barlow.
+Saatavissa: https://fonts.google.com/specimen/Barlow?preview.script=Latn
+Viitattu: 16.12.2026.
+
+**6. ULKOISET LINKIT**
+
+Yhteystietosivulla on käytetty Oulun seudun liikenteen verkkosivustolle johtavaa linkkiä. Linkin tarkoituksena on ohjata käyttäjä tutustumaan paikallisliikenteen aikatauluihin ja reitteihin.
+
+Lähde:
+Oulun seudun liikenne (OSL). s.a. Verkkosivusto.
+Luettavissa: https://www.osl.fi/
+Viitattu: 16.12.2026.
+
+**7. TEKIJÄNOIKEUS- JA VIITTAUSOHJEET**
+
+Lähdemerkintöjen laatimisessa ja tekijänoikeuksien huomioimisessa on hyödynnetty seuraavia verkkosivustoja:
+
+Kopiosto. s.a. Kopiraittila.
+Luettavissa: https://kopiraittila.fi/
+Viitattu: 16.12.2026.
+
+Oulun ammattikorkeakoulu. s.a. Viittausohjeet.
+Luettavissa: https://oamk.fi/opiskelu/opinnaytetyo/viittausohjeet/
+Viitattu: 16.12.2026.
+
+Tekijänoikeus.fi. s.a. Tietoa tekijänoikeudesta.
+Luettavissa: https://tekijanoikeus.fi/
+Viitattu: 16.12.2026.
+
+**8. HUOMAUTUS**
+
+Kahvila Aurora, sen tarina, yhteystiedot ja palvelut ovat kuvitteellisia. Ruokalista, hinnat ja aukioloajat ovat harjoitustyötä varten laadittuja esimerkkejä. Ruokavaliomerkintöjä ei ole tarkistettu.
+
+Sivusto on toteutettu opiskelutarkoituksessa, eikä se ole kaupallisessa käytössä.

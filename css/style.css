@@ -1,0 +1,522 @@
+@font-face {
+    font-family: "Oulun Graadi";
+    src: url("../fonts/OulunGraadi.otf") format("opentype");
+}
+@font-face {
+    font-family: "Barlow";
+    src: url("../fonts/Barlow-Regular.ttf") format("truetype");
+}
+h1, h2, h3 {
+    font-family: "Oulun Graadi", "Barlow", sans-serif;
+    color: #001e96;
+}
+*{
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Barlow", sans-serif;
+    background-color: white;
+    color: black;
+    line-height: 1.5;
+}
+#site-header{
+    background-color: #001e96;
+    padding: 1em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.logo{
+    width: 85px;
+    height: auto;
+}
+.title{
+    color: white;
+    font-size: 2em;
+}
+.main-nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.nav-link{
+    color: white;
+    text-decoration: none;
+    padding: 5px 8px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+.nav-link.active{
+    background-color: #e10069;
+}
+.nav-link:hover{
+    background-color: #00dbff;
+    color: #001e96;
+}
+.main{
+    width: 90%;
+    max-width: 1200px;
+    margin: 1em auto;
+    padding: 1em;
+}
+section{
+    margin-bottom: 2em;
+}
+.intro{
+    text-align: center;
+}
+.section-title{
+    margin-bottom: 0.5em;
+    font-size: 2em;
+}
+.section-text{
+    margin-bottom: 1em;
+    font-size: 1.1em;
+}
+.main-picture{
+    margin-bottom: 1.5em;
+}
+.main-image{
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+.image-caption{
+    font-size: 0.9em;
+    margin-top: 0.5em;
+    color: #555555;
+}
+.menu-link{
+    display: inline-block;
+    background-color: #001e96;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 1em;
+}
+.menu-link:hover{
+    background-color: #00dbff;
+    color: #001e96;
+}
+.selection{
+    text-align: center;
+}
+.cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.card{
+    border: 2px solid #001e96;
+    border-radius: 5px;
+    padding: 1em;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.card:hover{
+    border-color: #e10069;
+}
+.card-image{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.card-title{
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+    font-size: 1.5em;
+}
+.card-text{
+    margin-bottom: 1em;
+}
+.card-link{
+    display: inline-block;
+    background-color: white;
+    color: #001e96;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: auto;
+}
+.card-link:hover{
+    background-color: #e10069;
+    color: white;
+}
+.menu-intro{
+    text-align: center;
+}
+.menu-nav{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 2em;
+}
+.category-link{
+    background-color: #001e96;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.category-link:hover{
+    background-color: #00dbff;
+    color: #001e96;
+}
+.menu-section{
+    margin-bottom: 2em;
+}
+.menu-content{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+.menu-image{
+    width: 35%;
+    height: auto;
+    border-radius: 5px;
+}
+.menu-table{
+    width: 65%;
+    border-collapse: collapse;
+}
+.menu-table th{
+    background-color: #001e96;
+    color: white;
+    text-align: left;
+}
+.menu-table th, 
+.menu-table td{
+    border: 1px solid #001e96;
+    padding: 10px;
+}
+.lunch-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.lunch-day{
+    border: 2px solid #001e96;
+    border-radius: 5px;
+    background-color: white;
+    overflow: hidden;
+}
+.day-title{
+    background-color: #00dbff;
+    background-image: url(../images/aurora.png);
+    background-size: cover;
+    background-position: center;
+    color: #001e96;
+    padding: 10px;
+    font-size: 1.3em;
+}
+.lunch-list{
+    padding: 1em 2em;
+}
+.lunch-list li{
+    margin-bottom: 0.8em;
+}
+.friday{
+    grid-column: 1/3;
+}
+.friday-content{
+    padding: 1em;
+}
+.friday-content h4{
+    font-family: "Oulun Graadi", "Barlow", sans-serif;
+    color: #001e96;
+    font-size: 1.3em;
+    margin-bottom: 0.5em;
+}
+.lunch-note{
+    font-style: italic;
+    font-size: 0.9em;
+    margin-top: 1em;
+}
+.lunch-prices {
+    text-align: center;
+}
+.price-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.price-card {
+    border: 2px solid #001e96;
+    border-radius: 5px;
+    background-color: white;
+    padding: 1.5em;
+}
+.price-title{
+    background-image: url(../images/aurora.png);
+    background-color: #00dbff;
+    background-size: cover;
+    background-position: center;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1.5em;
+    margin-bottom: 0.5em;
+}
+.price{
+    color: #e10069;
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 0.5em;
+}
+.dietary-info {
+    border: 2px solid #001e96;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.dietary-title {
+    background-color: #001e96;
+    color: white;
+    padding: 10px;
+    font-size: 1.5em;
+}
+.dietary-list {
+    list-style-type: none;
+    padding: 1em;
+}
+.dietary-list li {
+    margin-bottom: 0.5em;
+}
+.dietary-list strong {
+    color: #001e96;
+}
+.dietary-note {
+    font-size: 0.9em;
+    font-style: italic;
+    padding: 1em;
+}
+.about-intro > .section-title:first-child {
+    text-align: center;
+}
+.about-intro .image-caption {
+    text-align: center;
+}
+.about-content{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.about-image{
+    width: 40%;
+    height: auto;
+    border-radius: 5px;
+}
+.about-text{
+    flex: 1;
+}
+.about-welcome{
+    background-color: #001e96;
+    color: white;
+    text-align: center;
+    padding: 2em;
+    border-radius: 5px;
+}
+.about-welcome .section-title{
+    color: white;
+}
+.welcome-link{
+    display: inline-block;
+    background-color: #e10069;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.welcome-link:hover{
+    background-color: #00dbff;
+    color: #001e96;
+}
+.contact-intro{
+    text-align: center;
+}
+.contact-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.contact-card{
+    border: 2px solid #e10069;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.contact-title{
+    background-color: #e10069;
+    color: white;
+    padding: 10px;
+    font-size: 1.5em;
+}
+.contact-content{
+    padding: 1.5em;
+}
+.contact-content h3{
+    margin-bottom: 1em;
+}
+.contact-content p{
+    padding: 1em;
+}
+.contact-note{
+    font-size: 0.9em;
+    font-style: italic;
+    color: #555555;
+}
+.hours-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.hours-table th{
+    background-color: #00dbff;
+    color: #001e96;
+    text-align: left;
+}
+.hours-table th, .hours-table td{
+    border: 1px solid #00dbff;
+    padding: 10px;
+}
+.opening-note{
+    color: #001e96;
+    font-weight: bold;
+    margin-top: 1em;
+}
+.arrival{
+    text-align: center;
+}
+.arrival-grid{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.arrival-card{
+    border: 2px solid #001e96;
+    border-radius: 5px;
+    padding: 1.5em;
+    background-color: white;
+}
+.arrival-card h3{
+    font-size: 1.5em;
+    margin-bottom: 0.5em;
+}
+.arrival-card p{
+    margin-bottom: 1em;
+}
+.arrival-link{
+    background-color: #00dbff;
+    border-radius: 5px;
+    color: #001e96;
+    padding: 10px 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.arrival-link:hover{
+    background-color: #e10069;
+    margin-top: 1em;
+    color: white;
+}
+#site-footer{
+    background-color: #001e96;
+    color: white;
+    padding: 1em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.footer-link {
+    background-color: #e10069;
+    color: white;
+    text-decoration: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+.footer-link:hover {
+    background-color: #00dbff;
+    color: #001e96;
+}
+@media (max-width:900px){
+    .logo{
+        width: 50px;
+    }
+    .brand{
+        gap: 10px;
+    }
+    .title{
+        font-size: 1.5em;
+    }
+    #site-header{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    .main-nav{
+        justify-content: center;
+        width: 100%;
+        gap: 10px;
+    }
+    .main{
+        width: 100%;
+    }
+    .section-title{
+        font-size: 1.5em;
+    }
+    .cards {
+        grid-template-columns: 1fr;
+    }
+    .menu-content {
+        flex-direction: column;
+    }
+    .menu-image {
+        width: 100%;
+    }
+    .menu-table {
+        width: 100%;
+    }
+    .lunch-grid {
+        grid-template-columns: 1fr;
+    }
+    .friday {
+        grid-column: 1 / 2;
+    }
+    .price-grid {
+        grid-template-columns: 1fr;
+    }
+    .about-content{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .about-image{
+        width: 100%;
+    }
+    .about-welcome{
+        padding: 1.5em;
+    }
+    .contact-grid{
+        grid-template-columns: 1fr;
+    }
+    .arrival-grid{
+        grid-template-columns: 1fr;
+    }
+    #site-footer{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
