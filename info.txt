@@ -15,7 +15,6 @@ Sivuston suunnittelussa ja toteutuksessa on hyödynnetty OpenAI:n ChatGPT-tekoä
 
 ChatGPT:tä on käytetty seuraaviin tarkoituksiin:
 
-- Sivuston rakenteen suunnittelu.
 - Tekstisisällön tuottaminen.
 - Kuvien ja kahvilan logon luominen.
 - HTML- ja CSS-koodin kehittäminen.
@@ -31,7 +30,7 @@ Luettavissa: https://chatgpt.com/
 
 Tekoälyllä luodut kuvat
 
-Kaikki sivuston kuvat ja kahvilan logo on luotu OpenAI ChatGPT -tekoälyllä lukuun ottamatta revontulet.png-kuvaa. Tekoälyllä luodut kuvat esittävät kuvitteellista Kahvila Auroraa, sen tuotteita ja tunnelmaa.
+Kaikki sivuston kuvat ja kahvilan logo on luotu OpenAI ChatGPT -tekoälyllä lukuun ottamatta revontulet.jpg-kuvaa. Tekoälyllä luodut kuvat esittävät kuvitteellista Kahvila Auroraa, sen tuotteita ja tunnelmaa.
 
 Lähde: OpenAI, ChatGPT.
 https://chatgpt.com/
@@ -39,7 +38,7 @@ Käytetty: joulukuu 2026.
 
 Unsplash-palvelusta ladattu kuva
 
-Tiedostonimi: revontulet.png
+Tiedostonimi: revontulet.jpg
 Kuvaaja: Dylan Shaw
 Kuvan nimi: A green aurora bore over a forest at night
 Kuvauspaikka: Rovaniemi, Suomi
