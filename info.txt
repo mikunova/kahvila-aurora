@@ -23,7 +23,7 @@ ChatGPT:tä on käytetty seuraaviin tarkoituksiin:
 Kaikki sivuston tekstisisällöt on tuotettu ChatGPT:n avulla. Kaikki sivuston kuvat ja kahvilan logo on luotu tekoälyllä lukuun ottamatta Unsplash-palvelusta ladattua revontulikuvaa.
 
 Lähde:
-OpenAI. 2026. ChatGPT. Tekoälysovellus.
+OpenAI 2026. ChatGPT. Tekoälysovellus.
 Luettavissa: https://chatgpt.com/
 
 3. KUVAT JA TEKIJÄNOIKEUDET
@@ -33,8 +33,7 @@ Tekoälyllä luodut kuvat
 Kaikki sivuston kuvat ja kahvilan logo on luotu OpenAI ChatGPT -tekoälyllä lukuun ottamatta revontulet.jpg-kuvaa. Tekoälyllä luodut kuvat esittävät kuvitteellista Kahvila Auroraa, sen tuotteita ja tunnelmaa.
 
 Lähde: OpenAI, ChatGPT.
-https://chatgpt.com/
-Käytetty: joulukuu 2026.
+Luettavissa: https://chatgpt.com/
 
 Unsplash-palvelusta ladattu kuva
 
@@ -45,7 +44,7 @@ Kuvauspaikka: Rovaniemi, Suomi
 Lähde: Unsplash
 Julkaisupäivä: 31.12.2024
 Lisenssi: Unsplash License
-Viitattu: 16.12.2026
+Luettu: 16.12.2026
 Käyttökohde: Meistä-sivu – Pohjoisen luonnon inspiroima
 
 Saatavissa:
@@ -58,14 +57,13 @@ https://unsplash.com/license
 
 Meistä-sivun sisältöä laadittaessa on hyödynnetty tietoa revontulien väreistä, Oulun merellisyydestä ja pohjoisen luonnon merkityksestä.
 
-Aurora Cast. 2026. Revontulien värit – Mistä eri sävyt johtuvat?
-Kirjoittaja: Markus Alanen.
+Alanen, M. 2026. Revontulien värit – Mistä eri sävyt johtuvat? Aurora Cast.
 Luettavissa: https://www.auroracast.fi/tietoa-revontulista/revontulien-varit
-Viitattu: 17.12.2026.
+Luettu: 17.12.2026.
 
-Visit Oulu. s.a. Oulun elämyksellisimmät majoitukset – yö, joka jää mieleen.
+Visit Oulu s.a. Oulun elämyksellisimmät majoitukset – yö, joka jää mieleen.
 Luettavissa: https://visitoulu.fi/yo-joka-jaa-mieleen/
-Viitattu: 17.12.2026.
+Luettu: 17.12.2026.
 
 Lähteiden pohjalta laaditut tekstit on muotoiltu ChatGPT:n avulla Kahvila Auroran teemaan sopiviksi.
 
@@ -78,9 +76,9 @@ Kahvila Auroran esimerkkilounaslista perustuu Café Roosterin viikon 51 lounasli
 Kahvila Aurora ei ole sidoksissa Café Roosteriin.
 
 Lähde:
-Café Rooster. 2026. Verkkosivusto ja viikon 51 lounaslista.
+Café Rooster 2026. Verkkosivusto ja viikon 51 lounaslista.
 Luettavissa: https://rooster.fi/
-Viitattu: 16.12.2026.
+Luettu: 16.12.2026.
 
 6. OULUN KAUPUNGIN BRÄNDI
 
@@ -101,38 +99,38 @@ Käytetyt fontit:
 
 Lähteet:
 
-Oulun kaupunki. s.a. Oulun kaupungin brändi.
+Oulun kaupunki s.a. Oulun kaupungin brändi.
 Luettavissa: https://www.ouka.fi/viestinta/brandi
-Viitattu: 16.12.2026.
+Luettu: 16.12.2026.
 
-Google Fonts. s.a. Barlow.
+Google Fonts s.a. Barlow.
 Saatavissa: https://fonts.google.com/specimen/Barlow?preview.script=Latn
-Viitattu: 16.12.2026.
+Luettu: 16.12.2026.
 
 7. ULKOISET LINKIT
 
 Yhteystietosivulla on käytetty Oulun seudun liikenteen verkkosivustolle johtavaa linkkiä. Linkin tarkoituksena on ohjata käyttäjä tutustumaan paikallisliikenteen aikatauluihin ja reitteihin.
 
 Lähde:
-Oulun seudun liikenne (OSL). s.a. Verkkosivusto.
+Oulun seudun liikenne (OSL) s.a. Verkkosivusto.
 Luettavissa: https://www.osl.fi/
-Viitattu: 16.12.2026.
+Luettu: 16.12.2026.
 
 8. TEKIJÄNOIKEUS- JA VIITTAUSOHJEET
 
 Lähdemerkintöjen laatimisessa ja tekijänoikeuksien huomioimisessa on hyödynnetty seuraavia verkkosivustoja:
 
-Kopiosto. s.a. Kopiraittila.
+Kopiosto s.a. Kopiraittila.
 Luettavissa: https://kopiraittila.fi/
-Viitattu: 16.12.2026.
+Luettu: 16.12.2026.
 
-Oulun ammattikorkeakoulu. s.a. Viittausohjeet.
+Oulun ammattikorkeakoulu s.a. Viittausohjeet.
 Luettavissa: https://oamk.fi/opiskelu/opinnaytetyo/viittausohjeet/
-Viitattu: 16.12.2026.
+Luettu: 16.12.2026.
 
-Tekijänoikeus.fi. s.a. Tietoa tekijänoikeudesta.
+Tekijänoikeus.fi s.a. Tietoa tekijänoikeudesta.
 Luettavissa: https://tekijanoikeus.fi/
-Viitattu: 16.12.2026.
+Luettu: 16.12.2026.
 
 9. HUOMAUTUS
 
